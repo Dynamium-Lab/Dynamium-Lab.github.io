@@ -44,4 +44,4 @@ News posts are one file per language per story (`2025-09-15-icarm-2025.md` and `
 
 Colors: near-black navy background `#0A1620`, gold accent `#E0A725` used sparingly (buttons, links). The logo is light blue and gold on a transparent background, so the site stays on a dark background. Font: Source Sans 3 from Google Fonts.
 
-Writing: plain, factual academic tone. No em dashes, no arrows in buttons, no all-caps labels, no emoji, no marketing superlatives ("cutting-edge", "pushing the boundaries"). News posts state who, what, where, and the funding source.
+Writing: clear and factual, but it does not have to be serious. Humour is welcome in news posts; do not rewrite the older jokey posts to make them formal. No em dashes, no arrows in buttons, no all-caps labels, no emoji. News posts state who, what, where, and the funding source when there is one.

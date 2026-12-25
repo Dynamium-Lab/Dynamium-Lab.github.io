@@ -39,6 +39,11 @@
   photo_position: "50% 20%"
   link: https://www.linkedin.com/in/gilde-vanel-tchane-djogdom-a1998810b/
 
+- name: Dani McLean
+  role_en: "Senior Research Associate"
+  role_fr: "Associé.e de recherche principal.e"
+  section: staff_grad
+
 - name: Rafael Santos Pérez
   role_en: "Research Professional"
   role_fr: "Professionnel de recherche"
@@ -85,6 +90,11 @@
   role_fr: "Étudiant à la maîtrise"
   section: staff_grad
 
+- name: Israël Muaka Wembi
+  role_en: "Master's Student"
+  role_fr: "Étudiante à la maîtrise"
+  section: staff_grad
+
 - name: Mariem Zrigua
   role_en: "Master's Student"
   role_fr: "Étudiante à la maîtrise"
@@ -127,6 +137,41 @@
   role_fr: "M.Sc.A., 2026"
   section: alumni
   link: https://www.linkedin.com/in/mouna-el-amari-9a010518a
+
+- name: Kristin Holt
+  role_en: "Research Intern, 2025 and 2026"
+  role_fr: "Stagiaire de recherche, 2025 et 2026"
+  section: alumni
+
+- name: Noah Montreuil
+  role_en: "Research Intern, 2025 and 2026"
+  role_fr: "Stagiaire de recherche, 2025 et 2026"
+  section: alumni
+
+- name: Daniel Peace
+  role_en: "Research Intern, 2026"
+  role_fr: "Stagiaire de recherche, 2026"
+  section: alumni
+
+- name: Muhammad Sannan Shahid
+  role_en: "Research Intern, 2026 (NUST, Pakistan)"
+  role_fr: "Stagiaire de recherche, 2026 (NUST, Pakistan)"
+  section: alumni
+
+- name: Diego Emmanuel Armenta Hernández
+  role_en: "Research Intern, 2026 (UTCV, Mexico)"
+  role_fr: "Stagiaire de recherche, 2026 (UTCV, Mexique)"
+  section: alumni
+
+- name: Doddy Rafael Gómez Vargas
+  role_en: "Research Intern, 2026 (CIMAT, Mexico)"
+  role_fr: "Stagiaire de recherche, 2026 (CIMAT, Mexique)"
+  section: alumni
+
+- name: Capucine Ferré
+  role_en: "Visiting PhD Student, 2026 (Université de Poitiers, France)"
+  role_fr: "Doctorante invitée, 2026 (Université de Poitiers, France)"
+  section: alumni
 
 - name: Rafael Arriaga Hernández
   role_en: "Research Intern, 2025"
