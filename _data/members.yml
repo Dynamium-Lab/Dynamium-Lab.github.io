@@ -39,6 +39,11 @@
   photo_position: "50% 20%"
   link: https://www.linkedin.com/in/gilde-vanel-tchane-djogdom-a1998810b/
 
+- name: Dani McLean
+  role_en: "Senior Research Associate"
+  role_fr: "Associé.e de recherche principal.e"
+  section: staff_grad
+
 - name: Rafael Santos Pérez
   role_en: "Research Professional"
   role_fr: "Professionnel de recherche"
@@ -83,6 +88,11 @@
 - name: Amal Charif Compaoré
   role_en: "Master's Student"
   role_fr: "Étudiant à la maîtrise"
+  section: staff_grad
+
+- name: Israël Muaka Wembi
+  role_en: "Master's Student"
+  role_fr: "Étudiante à la maîtrise"
   section: staff_grad
 
 - name: Mariem Zrigua
