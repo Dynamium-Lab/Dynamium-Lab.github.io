@@ -89,6 +89,7 @@
   role_en: "Master's Student"
   role_fr: "Étudiant à la maîtrise"
   section: staff_grad
+  photo: /assets/images/amal.jpg
 
 - name: Israël Muaka Wembi
   role_en: "Master's Student"
@@ -119,6 +120,8 @@
   role_en: "Master's Student (from January 2027)"
   role_fr: "Étudiant à la maîtrise (dès janvier 2027)"
   section: staff_grad
+  photo: /assets/images/ameur.jpg
+  photo_position: "50% 20%"
 
 - name: Mouad Chabba
   role_en: "MScA, 2026"
